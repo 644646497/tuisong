@@ -109,4 +109,5 @@ class AdvancedUserRecipeAll(BasicNewsRecipe):
         ('数字', 'https://feeds.feedburner.com/chinadigitaltimes/IyPt'),
         ('观察者网', 'https://rss.injahow.cn/guancha'),
         ('日经新闻', 'https://rijingmute-cell-ba44.w2700681.workers.dev/'),
+        ('科技新报', 'https://raw.githubusercontent.com/644646497/rs/refs/heads/main/technews_feed.xml'), 
     ]
